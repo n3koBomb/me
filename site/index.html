@@ -1,0 +1,149 @@
+<!doctype html>
+<html lang="de">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#151714">
+    <meta name="description" content="Hi, ich bin Nikolai. Fachinformatiker für Systemintegration in Ausbildung in Düsseldorf. Mein Portfolio rund um Webentwicklung, Linux und Automatisierung.">
+    <meta property="og:type" content="website">
+    <meta property="og:locale" content="de_DE">
+    <meta property="og:title" content="Nikolai — Zwischen Code und System.">
+    <meta property="og:description" content="Webprojekte bauen. Systeme verstehen. Lösungen verbinden. Ein Einblick in meine Projekte und meine Arbeit.">
+    <meta name="color-scheme" content="dark">
+    <title>Nikolai — Webentwicklung & Systemintegration</title>
+    <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="/styles.css">
+    <script src="/script.js" defer></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#inhalt">Zum Inhalt springen</a>
+
+    <header class="site-header">
+      <div class="container header-inner">
+        <a class="wordmark" href="#start" aria-label="Nikolai — zum Seitenanfang">nk<span>.</span></a>
+        <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="navigation" hidden>
+          <span>Menü</span><span class="menu-lines" aria-hidden="true"></span>
+        </button>
+        <nav id="navigation" class="navigation" aria-label="Hauptnavigation">
+          <a href="#projekte">Projekte</a>
+          <a href="#ueber-mich">Über mich</a>
+          <a href="#toolbox">Toolbox</a>
+          <a class="nav-contact" href="#kontakt">Lass uns vernetzen <span aria-hidden="true">↗</span></a>
+        </nav>
+      </div>
+    </header>
+
+    <main id="inhalt">
+      <section class="hero container" id="start" aria-labelledby="hero-title">
+        <div class="hero-copy">
+          <p class="eyebrow"><span class="status-dot" aria-hidden="true"></span> Hi, ich bin Nikolai. <span class="wave" aria-hidden="true">✳</span></p>
+          <h1 id="hero-title">Zwischen Code<br>und <em>System.</em></h1>
+          <p class="hero-intro">Ich baue Webprojekte, tüftle an Linux und verbinde gern die Dinge dazwischen.</p>
+          <p class="hero-description">Fachinformatiker für Systemintegration in Ausbildung.<br>Neugierig auf alles von der Oberfläche bis zum Server.</p>
+          <div class="hero-actions">
+            <a class="button button-primary" href="#projekte">Meine Projekte <span aria-hidden="true">↘</span></a>
+            <a class="text-link" href="https://github.com/n3koBomb" target="_blank" rel="noopener noreferrer">GitHub ansehen <span aria-hidden="true">↗</span><span class="sr-only"> (öffnet einen neuen Tab)</span></a>
+          </div>
+          <div class="hero-location"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M19 10c0 5-7 11-7 11S5 15 5 10a7 7 0 1 1 14 0Z"/><circle cx="12" cy="10" r="2.5"/></svg> Düsseldorf, Deutschland <span class="location-divider" aria-hidden="true">/</span> Lernen. Bauen. Verstehen.</div>
+        </div>
+
+        <div class="hero-art" aria-label="Illustration: Frontend, Schnittstelle und Server gehören zusammen" role="img">
+          <div class="art-grid"></div>
+          <div class="art-coordinate coordinate-top">51°13′ N · 06°47′ E</div>
+          <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+          <div class="diagram-line line-one"></div><div class="diagram-line line-two"></div>
+          <div class="system-node node-frontend"><span class="node-icon">&lt;/&gt;</span><span>Frontend<small>Die Oberfläche.</small></span><span class="node-dot"></span></div>
+          <div class="system-node node-api"><span class="node-icon">{ }</span><span>Schnittstelle<small>Die Verbindung.</small></span><span class="node-dot"></span></div>
+          <div class="system-node node-server"><span class="node-icon">&gt;_</span><span>System<small>Das Fundament.</small></span><span class="node-dot"></span></div>
+          <div class="terminal">
+            <div class="terminal-bar"><div class="terminal-dots"><i></i><i></i><i></i></div><span>nikolai@portfolio: ~</span><span>bash</span></div>
+            <div class="terminal-body"><p><span class="terminal-prompt">❯</span> whoami</p><p class="terminal-output">Neugierig. Lösungsorientiert.<br>Immer etwas am Bauen.</p><p><span class="terminal-prompt">❯</span> <span class="terminal-cursor"></span></p></div>
+          </div>
+          <span class="art-spark" aria-hidden="true">✳</span>
+          <div class="art-coordinate coordinate-bottom"><span class="status-dot"></span> connecting the dots<span>01 — ∞</span></div>
+        </div>
+      </section>
+
+      <div class="expertise-strip">
+        <div class="container expertise-inner"><span>WEBENTWICKLUNG</span><span class="strip-star" aria-hidden="true">✳</span><span>LINUX & SYSTEME</span><span class="strip-star" aria-hidden="true">✳</span><span>AUTOMATISIERUNG</span><span class="strip-star" aria-hidden="true">✳</span><span>IMMER NEUGIERIG</span><span class="strip-star" aria-hidden="true">✳</span></div>
+      </div>
+
+      <section class="section container projects" id="projekte" aria-labelledby="projects-title">
+        <div class="section-heading">
+          <div><p class="eyebrow section-label"><span>01</span> AUSGEWÄHLTE ARBEITEN</p><h2 id="projects-title">Gebaut, um zu <em>lernen.</em></h2></div>
+          <p>Eigene Ideen. Echte Herausforderungen.<br>Und bei jedem Projekt etwas Neues.</p>
+        </div>
+
+        <article class="project-card" aria-labelledby="mirokit-title">
+          <a class="project-visual visual-mirokit" href="https://mirokit.com" target="_blank" rel="noopener noreferrer" aria-label="MIRoKIT Website ansehen (öffnet einen neuen Tab)">
+            <img src="/assets/mirokit.svg" alt="Abstrakte Illustration aus farbigen Fenstern und einer Sonne für das Kultur- und Spieleprojekt MIRoKIT" width="640" height="440" loading="lazy">
+            <span class="visual-label">KULTUR TRIFFT WEB.</span><span class="visual-arrow" aria-hidden="true">↗</span>
+          </a>
+          <div class="project-content">
+            <p class="project-category"><span class="status-dot" aria-hidden="true"></span> WEBENTWICKLUNG & BACKEND <span class="project-number">/ 01</span></p>
+            <h3 id="mirokit-title">MIRoKIT<span class="accent">.</span></h3>
+            <p>Eine mehrsprachige Plattform im Kultur- und Spielebereich. Ich entwickle die Website und ihre Backendfunktionen – von der Newsverwaltung bis zu automatischen Bestätigungsmails.</p>
+            <ul class="tags" aria-label="Technologien"><li>JavaScript</li><li>Cloudflare Workers</li><li>D1 & R2</li><li>HTML / CSS</li></ul>
+            <div class="project-links"><a class="text-link" href="https://mirokit.com" target="_blank" rel="noopener noreferrer">Website ansehen <span aria-hidden="true">↗</span><span class="sr-only"> (öffnet einen neuen Tab)</span></a><a class="muted-link" href="https://github.com/n3koBomb/mirokit" target="_blank" rel="noopener noreferrer">Repository <span aria-hidden="true">↗</span><span class="sr-only"> (öffnet einen neuen Tab)</span></a></div>
+          </div>
+        </article>
+
+        <article class="project-card" aria-labelledby="linienblick-title">
+          <a class="project-visual visual-transit" href="https://github.com/n3koBomb/linienbahn" target="_blank" rel="noopener noreferrer" aria-label="linienblick auf GitHub ansehen (öffnet einen neuen Tab)">
+            <img src="/assets/linienblick.svg" alt="Schematische Illustration sich kreuzender Nahverkehrslinien mit Haltestellen" width="640" height="440" loading="lazy">
+            <span class="visual-label">DÜSSELDORF. GUT VERBUNDEN.</span><span class="visual-arrow" aria-hidden="true">↗</span>
+          </a>
+          <div class="project-content">
+            <p class="project-category"><span class="status-dot" aria-hidden="true"></span> KARTEN & DATEN <span class="project-number">/ 02</span></p>
+            <h3 id="linienblick-title">linienblick<span class="accent">.</span></h3>
+            <p>Den Düsseldorfer Nahverkehr im Blick: eine Karte mit Haltestellen, Linieninformationen und Meldungen. Dahinter stecken OpenStreetMap, GTFS und größere Fahrplandatensätze.</p>
+            <ul class="tags" aria-label="Projektthemen"><li>OpenStreetMap</li><li>GTFS</li><li>Datenverarbeitung</li></ul>
+            <p class="project-note">In Recherche: passende Datenquellen für Liveinformationen.</p>
+            <div class="project-links"><a class="text-link" href="https://github.com/n3koBomb/linienbahn" target="_blank" rel="noopener noreferrer">Projekt auf GitHub <span aria-hidden="true">↗</span><span class="sr-only"> (öffnet einen neuen Tab)</span></a></div>
+          </div>
+        </article>
+
+        <article class="project-card" aria-labelledby="game-title">
+          <a class="project-visual visual-game" href="https://nkodyssee.pages.dev" target="_blank" rel="noopener noreferrer" aria-label="3D-Webspiel öffnen (öffnet einen neuen Tab)">
+            <img src="/assets/webspiel.svg" alt="Abstrakte dreidimensionale Landschaft aus geometrischen Plattformen und einem schwebenden Würfel" width="640" height="440" loading="lazy">
+            <span class="visual-label">EINE IDEE. EINE EIGENE WELT.</span><span class="visual-arrow" aria-hidden="true">↗</span>
+          </a>
+          <div class="project-content">
+            <p class="project-category"><span class="status-dot" aria-hidden="true"></span> KREATIVES CODING <span class="project-number">/ 03</span></p>
+            <h3 id="game-title">3D-Webspiel<span class="accent">.</span></h3>
+            <p>Aus einer Facharbeit wurde eine eigene kleine Browserwelt. Ein Spiel, bei dem ich Frontend, Spiellogik und Systemstruktur zusammengebracht habe.</p>
+            <ul class="tags" aria-label="Technologien und Themen"><li>JavaScript</li><li>Three.js</li><li>3D & Interaktion</li></ul>
+            <div class="project-links"><a class="text-link" href="https://nkodyssee.pages.dev" target="_blank" rel="noopener noreferrer">Spiel ausprobieren <span aria-hidden="true">↗</span><span class="sr-only"> (öffnet einen neuen Tab)</span></a></div>
+          </div>
+        </article>
+        <p class="projects-footnote">Die Projektgrafiken sind illustrative Darstellungen.</p>
+        <a class="all-projects" href="https://github.com/n3koBomb?tab=repositories" target="_blank" rel="noopener noreferrer"><span>Noch mehr Baustellen und Ideen auf GitHub</span><span aria-hidden="true">↗</span><span class="sr-only"> (öffnet einen neuen Tab)</span></a>
+      </section>
+
+      <section class="about-section" id="ueber-mich" aria-labelledby="about-title">
+        <div class="container about-grid">
+          <div class="about-intro"><p class="eyebrow section-label"><span>02</span> DER MENSCH HINTER DEM CODE</p><h2 id="about-title">Nicht nur bauen.<br>Auch <em>verstehen.</em></h2><div class="about-stamp" aria-hidden="true"><span>LEARNING BY DOING</span><span class="stamp-star">✳</span><span>SEIT JEDEM ERSTEN VERSUCH.</span></div></div>
+          <div class="about-copy"><p class="large-copy">Mich interessiert, was unter der Oberfläche passiert – und wie aus einzelnen Teilen ein funktionierendes Ganzes wird.</p><p>Seit September 2026 mache ich bei <strong>Telefónica Germany / O₂ in Düsseldorf</strong> meine Ausbildung zum Fachinformatiker für Systemintegration. Die Softwareentwicklung bleibt dabei einer meiner Schwerpunkte: Ich möchte Systeme verstehen und eigene Lösungen dafür bauen.</p>
+            <div class="about-detail"><span class="detail-icon" aria-hidden="true">&gt;_</span><div><h3>Linux ist meine Spielwiese.</h3><p>CachyOS, Hyprland und Caelestia: Ich passe meine Desktopumgebung an und beschäftige mich mit Konfigurationen, Diensten und Prozessen.</p></div></div>
+            <div class="about-detail"><span class="detail-icon" aria-hidden="true">↻</span><div><h3>Wiederholt sich? Geht einfacher.</h3><p>Ob Python-Skript, Excel und VBA oder Power Automate: Ich suche nach Wegen, wiederkehrende Aufgaben zu vereinfachen.</p></div></div>
+            <blockquote>„Hat gestern noch funktioniert“ ist immerhin ein Zeitstempel, aber noch keine Fehleranalyse.<span>Mein Ansatz: Logs lesen. Fehler eingrenzen. Verstehen.</span></blockquote>
+          </div>
+        </div>
+      </section>
+
+      <section class="section container toolbox" id="toolbox" aria-labelledby="toolbox-title">
+        <div class="section-heading"><div><p class="eyebrow section-label"><span>03</span> WERKZEUGE & NEUGIER</p><h2 id="toolbox-title">Meine <em>Toolbox.</em></h2></div><p>Was ich nutze, hängt vom Projekt ab.<br>Was ich lerne, hört damit nicht auf.</p></div>
+        <div class="toolbox-grid">
+          <article class="toolbox-group"><span class="toolbox-icon" aria-hidden="true">&lt;/&gt;</span><h3>Web & Backend</h3><p>Von der ersten Oberfläche bis zur Schnittstelle.</p><ul class="tool-list"><li>JavaScript</li><li>HTML & CSS</li><li>Node.js</li><li>Express</li><li>Pug</li><li>Three.js</li><li>JSDoc</li></ul></article>
+          <article class="toolbox-group"><span class="toolbox-icon" aria-hidden="true">&gt;_</span><h3>Systeme & Daten</h3><p>Was eine Anwendung im Hintergrund zusammenhält.</p><ul class="tool-list"><li>Linux</li><li>Windows</li><li>Bash</li><li>Python</li><li>SQL / MySQL</li><li>Cloudflare Pages</li><li>Workers</li><li>D1 & R2</li></ul></article>
+          <article class="toolbox-group"><span class="toolbox-icon" aria-hidden="true">↗</span><h3>Workflow & Automation</h3><p>Struktur reinbringen und Abläufe vereinfachen.</p><ul class="tool-list"><li>Git & GitHub</li><li>Figma</li><li>Postman</li><li>Excel</li><li>VBA</li><li>Power Automate</li></ul></article>
+        </div>
+        <div class="learning"><span class="learning-label"><span class="status-dot" aria-hidden="true"></span> GERADE AUF MEINEM RADAR</span><p>Netzwerke & Hardware <span aria-hidden="true">/</span> Wartbare Software <span aria-hidden="true">/</span> Größere Datensätze <span aria-hidden="true">/</span> Gute Dokumentation</p><p class="learning-note">Weitere Berührungspunkte: PHP & Java. Neue Lernbereiche: Rust & Cargo.</p></div>
+      </section>
+
+      <section class="contact-section container" id="kontakt" aria-labelledby="contact-title"><div class="contact-panel"><div><p class="eyebrow">NEUGIER VERBINDET.</p><h2 id="contact-title">Gute Ideen beginnen<br>mit einem <em>Hallo.</em></h2><p>Du baust auch gern Dinge und willst dich austauschen?<br>Meine Projekte und mein Profil findest du auf GitHub.</p><a class="button button-dark" href="https://github.com/n3koBomb" target="_blank" rel="noopener noreferrer">Auf GitHub vernetzen <span aria-hidden="true">↗</span><span class="sr-only"> (öffnet einen neuen Tab)</span></a></div><span class="contact-spark" aria-hidden="true">✳</span><span class="contact-handle">@n3koBomb <span aria-hidden="true">↗</span></span></div></section>
+    </main>
+
+    <footer class="container footer"><a class="wordmark" href="#start" aria-label="Nikolai — zum Seitenanfang">nk<span>.</span></a><p>© <span id="year">2026</span> Nikolai <span aria-hidden="true">·</span> Mit Neugier gebaut.</p><a class="footer-top" href="#start">Zurück nach oben <span aria-hidden="true">↑</span></a></footer>
+  </body>
+</html>
