@@ -1,10 +1,8 @@
 # Hi, ich bin Nikolai 👋
 
-**Fachinformatiker für Systemintegration in Ausbildung · Webentwicklung · Linux · Automatisierung**
+**Webentwicklung · Linux · Automatisierung**
 
 Ich entwickle Webprojekte, beschäftige mich mit Linux und finde gerne heraus, wie Anwendungen und die Systeme dahinter zusammenarbeiten. Mich interessiert der Weg von der Benutzeroberfläche über die Schnittstelle bis zum Server.
-
-Seit September 2026 mache ich bei **Telefónica Germany / O₂ in Düsseldorf** meine Ausbildung zum Fachinformatiker für Systemintegration. Softwareentwicklung bleibt dabei einer meiner Schwerpunkte: Ich möchte Systeme verstehen und eigene Lösungen dafür bauen.
 
 ## 🚀 Projekte
 
@@ -16,13 +14,13 @@ Ein mehrsprachiges Webprojekt im Kultur- und Spielebereich. Ich arbeite an der W
 - **Technik:** JavaScript, HTML/CSS, Cloudflare Pages, Workers, D1 und R2.
 - **Website:** [mirokit.com](https://mirokit.com)
 
-### [linienblick](https://github.com/n3koBomb/linienbahn)
+### [linienblick](https://github.com/n3koBomb/linienblick)
 
 Ein Projekt rund um den Düsseldorfer Nahverkehr. Im Mittelpunkt stehen eine Karte mit Haltestellen, Linieninformationen und Meldungen.
 
 - **Themen:** OpenStreetMap, GTFS-Daten und die Verarbeitung größerer Fahrplandatensätze.
 - **In Planung und Recherche:** geeignete Datenquellen für Liveinformationen zu Bussen und Bahnen.
-- **Repository:** `n3koBomb/linienbahn`
+- **Repository:** `n3koBomb/linienblick`
 
 ### [3D-Webspiel](https://nkodyssee.pages.dev)
 
